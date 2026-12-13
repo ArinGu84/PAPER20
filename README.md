@@ -45,3 +45,12 @@
 
 
 <img width="1469" height="834" alt="image" src="https://github.com/user-attachments/assets/01f0f127-3c64-42fd-bf9b-b94c41f17c19" />
+
+
+
+## Содержание работы
+
+- [Часть 2. Спецификация исправления](specification.md)
+- [Часть 3. Критерии приемки](acceptance.md)
+- [Часть 4. Остаточный риск](residual-risk.md)
+- [Доп задание. Ложное исправление](false-fix.md)
